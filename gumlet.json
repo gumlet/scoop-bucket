@@ -1,19 +1,19 @@
 {
-    "version": "1.3.0",
+    "version": "1.3.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gumlet/cli/releases/download/v1.3.0/gumlet_windows_x86_64.zip",
+            "url": "https://github.com/gumlet/cli/releases/download/v1.3.1/gumlet_windows_x86_64.zip",
             "bin": [
                 "gumlet.exe"
             ],
-            "hash": "a1d4b3c5efe3f19bb0be18c9c333e8772683216707eca3e8f58e1253179ab85c"
+            "hash": "76d56e5bb9029f0da19ca283089099132d66c9bed0600d9873d266fa422cd275"
         },
         "arm64": {
-            "url": "https://github.com/gumlet/cli/releases/download/v1.3.0/gumlet_windows_arm64.zip",
+            "url": "https://github.com/gumlet/cli/releases/download/v1.3.1/gumlet_windows_arm64.zip",
             "bin": [
                 "gumlet.exe"
             ],
-            "hash": "5a7d5b2d7b18dbf3b31c568b6d83b283a0a22b511d132b2e3449292850f3a42d"
+            "hash": "8ed7d287c6b5cfbced783963701291150b0ab4c7a8d4edc32775ad257ff654ef"
         }
     },
     "homepage": "https://www.gumlet.com",
